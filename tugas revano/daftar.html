@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daftar — Pertanian Pintar</title>
+    <meta
+      name="description"
+      content="Buat akun Pertanian Pintar untuk mengakses panduan lengkap dan tips pertanian modern."
+    />
+    <link rel="stylesheet" href="daftar.css" />
+  </head>
+  <body>
+    <main>
+      <section class="register-wrapper">
+        <div class="register-container">
+          <div class="register-form-wrapper">
+            <div class="register-header">
+              <h2>Buat Akun Baru</h2>
+              <p>
+                Bergabunglah dengan ribuan petani modern dan kembangkan
+                pertanian Anda.
+              </p>
+            </div>
+
+            <form class="register-form" onsubmit="handleRegisterSubmit(event)">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">Nama Depan</label>
+                  <input
+                    type="text"
+                    id="firstName"
+                    name="firstName"
+                    placeholder="Nama depan Anda"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="lastName">Nama Belakang</label>
+                  <input
+                    type="text"
+                    id="lastName"
+                    name="lastName"
+                    placeholder="Nama belakang Anda"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Masukkan email Anda"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Nomor Telepon</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="Masukkan nomor telepon (opsional)"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="farmType">Jenis Pertanian</label>
+                <select id="farmType" name="farmType" required>
+                  <option value="">-- Pilih jenis pertanian --</option>
+                  <option value="padi">Padi</option>
+                  <option value="sayuran">Sayuran</option>
+                  <option value="buah">Buah-buahan</option>
+                  <option value="perkebunan">Perkebunan</option>
+                  <option value="lainnya">Lainnya</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="password">Kata Sandi</label>
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Buat kata sandi (minimal 8 karakter)"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="confirmPassword">Konfirmasi Kata Sandi</label>
+                <input
+                  type="password"
+                  id="confirmPassword"
+                  name="confirmPassword"
+                  placeholder="Konfirmasi kata sandi"
+                  required
+                />
+              </div>
+
+              <div class="form-checkbox">
+                <input type="checkbox" id="terms" name="terms" required />
+                <label for="terms"
+                  >Saya setuju dengan <a href="#">Syarat & Ketentuan</a> dan
+                  <a href="#">Kebijakan Privasi</a></label
+                >
+              </div>
+
+              <button type="submit" class="btn btn-register">
+                Daftar Akun
+              </button>
+            </form>
+
+            <div class="register-divider">
+              <span>atau</span>
+            </div>
+
+            <div class="register-login">
+              <p>Sudah punya akun?</p>
+              <a href="login.html" class="btn btn-login-alt">Masuk di Sini</a>
+            </div>
+          </div>
+
+          <div class="register-benefits">
+            <h3>Keuntungan Mendaftar</h3>
+            <div class="benefits-list">
+              <div class="benefit-item">
+                <div class="benefit-icon">📚</div>
+                <h4>Panduan Lengkap</h4>
+                <p>
+                  Akses ribuan panduan budidaya dari para ahli pertanian
+                  profesional.
+                </p>
+              </div>
+
+              <div class="benefit-item">
+                <div class="benefit-icon">💡</div>
+                <h4>Tips & Trik</h4>
+                <p>
+                  Dapatkan tips praktis untuk meningkatkan hasil panen Anda.
+                </p>
+              </div>
+
+              <div class="benefit-item">
+                <div class="benefit-icon">📈</div>
+                <h4>Analisis Pasar</h4>
+                <p>
+                  Pantau harga pasar real-time dan buat keputusan bisnis yang
+                  lebih baik.
+                </p>
+              </div>
+
+              <div class="benefit-item">
+                <div class="benefit-icon">🤝</div>
+                <h4>Jaringan Petani</h4>
+                <p>
+                  Terhubung dengan petani lain dan berbagi pengalaman serta
+                  strategi.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="year"></span> PertanianPintar — Semua hak dilindungi.
+        </p>
+        <p class="small">
+          Sumber: teknik budidaya umum dan praktik terbaik pertanian.
+        </p>
+      </div>
+    </footer>
+
+    <script src="daftar.js"></script>
+  </body>
+</html>

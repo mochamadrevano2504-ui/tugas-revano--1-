@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toko Pertanian — Pertanian Pintar</title>
+  <meta name="description" content="Belanja benih, pupuk, pestisida, alat pertanian, dan peralatan modern untuk mendukung budidaya Anda.">
+  <link rel="stylesheet" href="toko.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Pertanian<span class="accent">Pintar</span></h1>
+      <nav class="main-nav">
+        <a href="home.html">Beranda</a>
+        <a href="home.html#about">Tentang</a>
+        <a href="panduan-padi.html">Panduan Padi</a>
+        <a href="#cart-summary" class="nav-cart" aria-label="Keranjang Belanja">
+          <!-- simple cart SVG icon -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M6 6h15l-1.5 9h-12L6 6z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
+            <circle cx="10" cy="20" r="1" fill="currentColor"></circle>
+            <circle cx="18" cy="20" r="1" fill="currentColor"></circle>
+          </svg>
+          <span class="cart-badge" id="navCartCount">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="shop-hero">
+      <div class="container">
+        <div class="shop-hero-content">
+          <h1>Toko Pertanian Pintar</h1>
+          <p>Suplai lengkap untuk kebutuhan pertanian modern Anda — dari benih hingga mesin</p>
+          <div class="shop-search">
+            <input type="text" id="searchInput" placeholder="Cari produk...">
+            <button id="searchBtn" class="btn">🔍 Cari</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container shop-container">
+      <aside class="shop-filter">
+        <h3>Kategori Produk</h3>
+        <nav class="filter-nav">
+          <button class="filter-btn active" data-category="semua">Semua Produk</button>
+          <button class="filter-btn" data-category="benih">Benih & Bibit</button>
+          <button class="filter-btn" data-category="pupuk">Pupuk</button>
+          <button class="filter-btn" data-category="pestisida">Pestisida</button>
+          <button class="filter-btn" data-category="media">Media Tanam</button>
+          <button class="filter-btn" data-category="alat">Alat & Mesin</button>
+        </nav>
+      </aside>
+
+      <section class="shop-content">
+        <!-- Benih & Bibit -->
+        <div class="product-category" id="category-benih">
+          <h2>🌾 Benih & Bibit</h2>
+          <p class="category-desc">Pilihan benih dan bibit berkualitas untuk hasil panen optimal</p>
+          <div class="product-grid">
+            <div class="product-card">
+              <div class="product-image">🌾</div>
+              <h3>Benih Padi Ciherang</h3>
+              <p class="product-desc">Varietas padi hasil tinggi, adaptif, cocok untuk berbagai kondisi lahan</p>
+              <div class="product-specs">
+                <span class="spec">✓ Hasil tinggi</span>
+                <span class="spec">✓ Adaptif</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 55.000/kg</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🌾</div>
+              <h3>Benih Padi Inpari 30</h3>
+              <p class="product-desc">Tahan wereng, produktivitas tinggi, untuk sawah irigasi</p>
+              <div class="product-specs">
+                <span class="spec">✓ Tahan wereng</span>
+                <span class="spec">✓ Produktif</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 58.000/kg</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🥕</div>
+              <h3>Paket Benih Sayuran Mix</h3>
+              <p class="product-desc">Tomat, cabai, bayam, brokoli - pilihan lengkap untuk bertani sayuran</p>
+              <div class="product-specs">
+                <span class="spec">✓ 4 jenis</span>
+                <span class="spec">✓ Organik</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 125.000/paket</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🍎</div>
+              <h3>Bibit Buah Mango Thai</h3>
+              <p class="product-desc">Bibit okulasi, berbuah dalam 2-3 tahun, rasa manis</p>
+              <div class="product-specs">
+                <span class="spec">✓ Okulasi</span>
+                <span class="spec">✓ Berbuah cepat</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 85.000/batang</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🥔</div>
+              <h3>Benih Palawija Mix</h3>
+              <p class="product-desc">Jagung, kedelai, kacang tanah - paket rotasi tanaman</p>
+              <div class="product-specs">
+                <span class="spec">✓ Rotasi</span>
+                <span class="spec">✓ Hemat</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 150.000/paket</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🌱</div>
+              <h3>Bibit Karet Unggul</h3>
+              <p class="product-desc">Klone PB260, produktivitas tinggi, hasil karet berkualitas</p>
+              <div class="product-specs">
+                <span class="spec">✓ Klone unggul</span>
+                <span class="spec">✓ Produktif</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 45.000/batang</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pupuk -->
+        <div class="product-category" id="category-pupuk">
+          <h2>🌿 Pupuk</h2>
+          <p class="category-desc">Berbagai jenis pupuk untuk meningkatkan kesuburan tanah dan hasil panen</p>
+          <div class="product-grid">
+            <div class="product-card">
+              <div class="product-image">🪶</div>
+              <h3>Kompos Organik Premium</h3>
+              <p class="product-desc">Kompos matang, kaya nutrisi, meningkatkan struktur tanah</p>
+              <div class="product-specs">
+                <span class="spec">✓ 100% organik</span>
+                <span class="spec">✓ Matang</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 3.500/kg (min. 50kg)</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🪶</div>
+              <h3>Pupuk Urea (Nitrogen)</h3>
+              <p class="product-desc">Pupuk nitrogen tinggi, bobot kemasan 50kg, untuk pertumbuhan vegetatif</p>
+              <div class="product-specs">
+                <span class="spec">✓ 50kg</span>
+                <span class="spec">✓ N tinggi</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 145.000/karung</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🪶</div>
+              <h3>Pupuk NPK 16:16:16</h3>
+              <p class="product-desc">Pupuk lengkap seimbang, cocok untuk semua fase pertumbuhan</p>
+              <div class="product-specs">
+                <span class="spec">✓ Lengkap</span>
+                <span class="spec">✓ Seimbang</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 198.000/karung 50kg</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🪶</div>
+              <h3>Pupuk ZA (Sulfat Amonium)</h3>
+              <p class="product-desc">Nitrogen + sulfur, untuk tanah tinggi pH, pemupukan susulan</p>
+              <div class="product-specs">
+                <span class="spec">✓ N + S</span>
+                <span class="spec">✓ 50kg</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 135.000/karung</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🪶</div>
+              <h3>Pupuk SP-36 (Fosfat)</h3>
+              <p class="product-desc">Fosfor tinggi, untuk pembentukan akar dan bunga, bobot 50kg</p>
+              <div class="product-specs">
+                <span class="spec">✓ P tinggi</span>
+                <span class="spec">✓ Akar kuat</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 168.000/karung</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🪶</div>
+              <h3>Pupuk KCl (Kalium)</h3>
+              <p class="product-desc">Kalium murni, meningkatkan kualitas hasil panen dan ketahanan penyakit</p>
+              <div class="product-specs">
+                <span class="spec">✓ K tinggi</span>
+                <span class="spec">✓ Kualitas</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 195.000/karung 50kg</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pestisida & Fungisida -->
+        <div class="product-category" id="category-pestisida">
+          <h2>🛡️ Pestisida & Fungisida</h2>
+          <p class="category-desc">Solusi pengendalian hama dan penyakit tanaman yang aman</p>
+          <div class="product-grid">
+            <div class="product-card">
+              <div class="product-image">🛡️</div>
+              <h3>Insektisida Organik</h3>
+              <p class="product-desc">Berbahan neem, aman untuk lingkungan, efektif lawan wereng</p>
+              <div class="product-specs">
+                <span class="spec">✓ Organik</span>
+                <span class="spec">✓ 1 liter</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 65.000/botol 1L</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🛡️</div>
+              <h3>Fungisida Trichoderma</h3>
+              <p class="product-desc">Biofungisida, mencegah jamur, meningkatkan kesehatan tanah</p>
+              <div class="product-specs">
+                <span class="spec">✓ Bio</span>
+                <span class="spec">✓ 500gr</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 85.000/kemasan</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🛡️</div>
+              <h3>Pembasmi Hama Penggerek</h3>
+              <p class="product-desc">Untuk hama penggerek batang padi, botol 250ml</p>
+              <div class="product-specs">
+                <span class="spec">✓ Padi</span>
+                <span class="spec">✓ 250ml</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 42.000/botol</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🛡️</div>
+              <h3>Obat BLB (Bakteri Hawar)</h3>
+              <p class="product-desc">Bacterisida untuk hawar daun bakteri pada padi, 500ml</p>
+              <div class="product-specs">
+                <span class="spec">✓ Bakteri</span>
+                <span class="spec">✓ 500ml</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 55.000/botol</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🛡️</div>
+              <h3>Paket Obat Tanaman Mix</h3>
+              <p class="product-desc">Kombinasi insektisida, fungisida, bacterisida untuk perlindungan maksimal</p>
+              <div class="product-specs">
+                <span class="spec">✓ 3 jenis</span>
+                <span class="spec">✓ Hemat</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 185.000/paket</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🛡️</div>
+              <h3>Pupuk Cair Seaweed</h3>
+              <p class="product-desc">Meningkatkan imunitas tanaman, juga untuk pencegahan hama</p>
+              <div class="product-specs">
+                <span class="spec">✓ 1 liter</span>
+                <span class="spec">✓ Imun</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 48.000/botol</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Media Tanam -->
+        <div class="product-category" id="category-media">
+          <h2>🌱 Media Tanam & Bahan Organik</h2>
+          <p class="category-desc">Bahan berkualitas untuk media tanam optimal</p>
+          <div class="product-grid">
+            <div class="product-card">
+              <div class="product-image">🪨</div>
+              <h3>Campuran Media Tanam (Soil Mix)</h3>
+              <p class="product-desc">Tanah + kompos + pasir, siap pakai untuk pot, 20kg</p>
+              <div class="product-specs">
+                <span class="spec">✓ 20kg</span>
+                <span class="spec">✓ Siap pakai</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 95.000/sak</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🌴</div>
+              <h3>Cocopeat (Tempurung Kelapa)</h3>
+              <p class="product-desc">Media tanam modern, daya tahan air tinggi, 5kg</p>
+              <div class="product-specs">
+                <span class="spec">✓ Kelapa</span>
+                <span class="spec">✓ 5kg</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 78.000/bungkus</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🪨</div>
+              <h3>Arang Sekam (Husk Charcoal)</h3>
+              <p class="product-desc">Meningkatkan aerasi, menyimpan air, 10kg</p>
+              <div class="product-specs">
+                <span class="spec">✓ 10kg</span>
+                <span class="spec">✓ Aerasi</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 55.000/sak</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🌾</div>
+              <h3>Mulsa Jerami Padi</h3>
+              <p class="product-desc">Serbuk sekam kering, menekan gulma, hemat air, 50kg</p>
+              <div class="product-specs">
+                <span class="spec">✓ 50kg</span>
+                <span class="spec">✓ Murah</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 65.000/karung</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🪨</div>
+              <h3>Mulsa Plastik Hitam-Perak</h3>
+              <p class="product-desc">Roll 1mx100m, menghangatkan tanah, hemat air, kualitas tebal</p>
+              <div class="product-specs">
+                <span class="spec">✓ 100m</span>
+                <span class="spec">✓ Premium</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 325.000/roll</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🌿</div>
+              <h3>Biofertilizer EM4</h3>
+              <p class="product-desc">Mikroorganisme penyubur, meningkatkan kesuburan tanah, 1 liter</p>
+              <div class="product-specs">
+                <span class="spec">✓ 1L</span>
+                <span class="spec">✓ Organik</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 45.000/botol</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Alat & Mesin -->
+        <div class="product-category" id="category-alat">
+          <h2>🔧 Alat & Mesin Pertanian</h2>
+          <p class="category-desc">Peralatan modern untuk meningkatkan efisiensi pertanian Anda</p>
+          <div class="product-grid">
+            <div class="product-card">
+              <div class="product-image">💨</div>
+              <h3>Sprayer Manual Punggung</h3>
+              <p class="product-desc">Kapasitas 16L, stainless steel, cocok untuk pestisida & pupuk cair</p>
+              <div class="product-specs">
+                <span class="spec">✓ 16L</span>
+                <span class="spec">✓ Manual</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 185.000</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">⚡</div>
+              <h3>Sprayer Elektrik</h3>
+              <p class="product-desc">Daya baterai 12V, kapasitas 20L, hemat tenaga, jauh 8-10 meter</p>
+              <div class="product-specs">
+                <span class="spec">✓ 20L</span>
+                <span class="spec">✓ Elektrik</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 580.000</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">💨</div>
+              <h3>Mesin Fogging (Kabut)</h3>
+              <p class="product-desc">Untuk fogging pestisida, kapasitas 20L, jangkauan luas</p>
+              <div class="product-specs">
+                <span class="spec">✓ 20L</span>
+                <span class="spec">✓ Fogging</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 2.450.000</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">💧</div>
+              <h3>Pompa Air Mini Elektrik</h3>
+              <p class="product-desc">1 hp, 220V, cocok untuk irigasi sawah & pengisian tangki</p>
+              <div class="product-specs">
+                <span class="spec">✓ 1 hp</span>
+                <span class="spec">✓ 220V</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 1.250.000</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🚜</div>
+              <h3>Mini Traktor Roda 2</h3>
+              <p class="product-desc">7 hp, cocok untuk garap lahan 0.5 hektar, hemat bahan bakar</p>
+              <div class="product-specs">
+                <span class="spec">✓ 7hp</span>
+                <span class="spec">✓ Roda 2</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 8.500.000</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🔨</div>
+              <h3>Cultivator Manual</h3>
+              <p class="product-desc">Pengolah tanah, 4 gigi, ringan mudah digunakan, cocok tanah gembur</p>
+              <div class="product-specs">
+                <span class="spec">✓ 4 gigi</span>
+                <span class="spec">✓ Manual</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 125.000</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </tool>
+
+            <div class="product-card">
+              <div class="product-image">🌡️</div>
+              <h3>Sensor Kelembapan Tanah</h3>
+              <p class="product-desc">Digital, wireless, real-time monitoring, IP67 waterproof</p>
+              <div class="product-specs">
+                <span class="spec">✓ Digital</span>
+                <span class="spec">✓ Wireless</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 425.000</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">💧</div>
+              <h3>Sistem Irigasi Tetes</h3>
+              <p class="product-desc">Hemat air 60%, set lengkap untuk 100m², kontrol mudah</p>
+              <div class="product-specs">
+                <span class="spec">✓ 100m²</span>
+                <span class="spec">✓ Hemat air</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 950.000</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🌿</div>
+              <h3>Paket Hidroponik Lengkap</h3>
+              <p class="product-desc">Sistem NFT, untuk 60 tanaman, cocok sayuran leafy</p>
+              <div class="product-specs">
+                <span class="spec">✓ 60 tanaman</span>
+                <span class="spec">✓ NFT</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 3.250.000</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">🌾</div>
+              <h3>Cangkul & Sekop Berkualitas</h3>
+              <p class="product-desc">Paket 3 pcs (cangkul, sekop, cetok), handle kayu kuat</p>
+              <div class="product-specs">
+                <span class="spec">✓ 3pcs</span>
+                <span class="spec">✓ Kuat</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 185.000/set</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-image">✂️</div>
+              <h3>Sabit & Gunting Pemangkas</h3>
+              <p class="product-desc">Paket lengkap untuk panen dan pemangkasan, stainless steel</p>
+              <div class="product-specs">
+                <span class="spec">✓ 2pcs</span>
+                <span class="spec">✓ Stainless</span>
+              </div>
+              <div class="product-footer">
+                <span class="price">Rp 95.000/set</span>
+                <button class="btn-cart">+ Keranjang</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Shopping Cart Summary -->
+    <section id="cart-summary" class="cart-summary">
+      <div class="container">
+        <h2>📦 Ringkasan Belanja Anda</h2>
+        <div class="cart-info">
+          <div class="cart-stat">
+            <span class="stat-label">Total Item</span>
+            <span class="stat-value" id="cartCount">0</span>
+          </div>
+          <div class="cart-stat">
+            <span class="stat-label">Subtotal</span>
+            <span class="stat-value" id="cartTotal">Rp 0</span>
+          </div>
+          <div class="cart-actions">
+            <button class="btn" id="viewCartBtn">Lihat Keranjang</button>
+            <button class="btn alt">Lanjut Belanja</button>
+          </div>
+        </div>
+        <p class="cart-notice">💡 <strong>Terkendala pembelian?</strong> Hubungi WhatsApp kami untuk bantuan pemesanan custom atau jumlah besar.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> PertanianPintar — Semua hak dilindungi.</p>
+      <p class="small">Sumber: teknik budidaya umum dan praktik terbaik pertanian.</p>
+    </div>
+  </footer>
+
+  <script src="toko.js"></script>
+</body>
+</html>

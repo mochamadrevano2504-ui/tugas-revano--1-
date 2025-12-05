@@ -1,0 +1,180 @@
+<!-- File: index.html -->
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pertanian Pintar — Solusi & Tips</title>
+    <meta
+      name="description"
+      content="Sumber informasi pertanian: teknik, komoditas, pasar, dan tips praktis untuk petani modern."
+    />
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <h1 class="brand">Pertanian<span class="accent">Pintar</span></h1>
+        <nav class="main-nav">
+          <a href="#home">Beranda</a>
+          <a href="#about">Tentang</a>
+          <a href="panduan-padi.html">Panduan Padi</a>
+          <a href="toko.html">Toko</a>
+          <a href="#contact">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-grid">
+          <div>
+            <h2>Solusi Pertanian Modern untuk Petani Indonesia</h2>
+            <p>
+              Gabungkan teknik tradisional & teknologi untuk hasil lebih baik,
+              risiko lebih kecil, dan pasar yang lebih luas.
+            </p>
+            <div class="cta-row">
+              <a class="btn" href="#komoditas">Pelajari Komoditas</a>
+              <a class="btn alt" href="#tips">Tips Praktis</a>
+            </div>
+          </div>
+          <figure class="hero-image">
+            <img
+              src="https://i.pinimg.com/736x/1b/a1/bb/1ba1bb67297161e239e588b37877006e.jpg"
+              alt="Kebun padi yang indah"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section id="about" class="container about">
+        <h3>Tentang Kami</h3>
+        <p>
+          PertanianPintar bertujuan membantu petani dan pelaku agribisnis lewat
+          panduan praktis, teknik budidaya, pemilihan benih, manajemen hama, dan
+          informasi pasar.
+        </p>
+        <ul class="features">
+          <li>
+            <strong>Teknik Budidaya</strong>
+            <p>
+              Panduan step-by-step untuk irigasi, pemupukan, dan rotasi tanaman.
+            </p>
+          </li>
+          <li>
+            <strong>Teknologi</strong>
+            <p>
+              Informasi alat, sensor kelembapan, dan solusi sistem irigasi hemat
+              air.
+            </p>
+          </li>
+          <li>
+            <strong>Pemasaran</strong>
+            <p>
+              Cara mengakses pasar lokal & online untuk menaikkan margin
+              keuntungan.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="komoditas" class="container cards">
+        <h3>Komoditas Unggulan</h3>
+        <div class="card-grid">
+          <article class="card">
+            <h4>Padi</h4>
+            <p>
+              Varietas tahan kekeringan dan panduan musim tanam yang efisien.
+            </p>
+          </article>
+          <article class="card">
+            <h4>Sayuran</h4>
+            <p>
+              Teknik rumah kaca sederhana, pemupukan organik, dan rotasi untuk
+              mencegah penyakit.
+            </p>
+          </article>
+          <article class="card">
+            <h4>Buah-buahan</h4>
+            <p>
+              Perawatan pohon, pemangkasan, dan panen untuk kualitas ekspor.
+            </p>
+          </article>
+          <article class="card">
+            <h4>Perkebunan</h4>
+            <p>
+              Kelapa sawit, karet, dan kakao — manajemen berkelanjutan & nilai
+              tambah produk.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="tips" class="container tips">
+        <h3>Tips Praktis</h3>
+        <ol>
+          <li>
+            Uji tanah setidaknya sekali per musim untuk menyesuaikan pemupukan.
+          </li>
+          <li>
+            Gunakan mulsa untuk mempertahankan kelembapan dan menekan gulma.
+          </li>
+          <li>Rotasi tanaman untuk memutus siklus hama dan penyakit.</li>
+          <li>
+            Catat biaya & hasil panen — data sederhana membantu pengambilan
+            keputusan.
+          </li>
+          <li>
+            Manfaatkan kelompok tani untuk berbagi alat dan akses pasar yang
+            lebih besar.
+          </li>
+        </ol>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h3>Kontak</h3>
+        <p>
+          Untuk kerjasama, kirim email ke
+          <a href="mailto:halo@pertanianpintar.id">halo@pertanianpintar.id</a>
+          atau hubungi via telepon/WA di <strong>0812-XXXX-XXXX</strong>.
+        </p>
+
+        <form class="contact-form" onsubmit="handleFormSubmit(event)">
+          <label for="nama">Nama</label>
+          <input
+            type="text"
+            id="nama"
+            name="nama"
+            placeholder="Nama Anda"
+            required
+          />
+
+          <label for="pesan">Pesan</label>
+          <textarea
+            id="pesan"
+            name="pesan"
+            rows="4"
+            placeholder="Tulis pesan singkat"
+            required
+          ></textarea>
+
+          <button type="submit" class="btn">Kirim</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="year"></span> PertanianPintar — Semua hak dilindungi.
+        </p>
+        <p class="small">
+          Sumber: teknik budidaya umum dan praktik terbaik pertanian.
+        </p>
+      </div>
+    </footer>
+
+    <script src="home.js"></script>
+  </body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login — Pertanian Pintar</title>
+    <meta
+      name="description"
+      content="Masuk ke akun Pertanian Pintar untuk mengakses panduan dan tips pertanian."
+    />
+    <link rel="stylesheet" href="login.css" />
+  </head>
+  <body>
+    <main>
+      <section class="login-wrapper">
+        <div class="login-container">
+          <div class="login-form-wrapper">
+            <div class="login-header">
+              <h2>Masuk ke Akun Anda</h2>
+              <p>
+                Akses panduan lengkap, tips praktis, dan komunitas petani
+                modern.
+              </p>
+            </div>
+
+            <form class="login-form" onsubmit="handleLoginSubmit(event)">
+              <div class="form-group">
+                <label for="email">Email atau Username</label>
+                <input
+                  type="text"
+                  id="email"
+                  name="email"
+                  placeholder="Masukkan email atau username"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="password">Kata Sandi</label>
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="Masukkan kata sandi"
+                  required
+                />
+              </div>
+
+              <div class="form-options">
+                <div class="form-checkbox">
+                  <input type="checkbox" id="remember" name="remember" />
+                  <label for="remember">Ingat saya</label>
+                </div>
+                <a href="#" class="forgot-password">Lupa kata sandi?</a>
+              </div>
+
+              <button type="submit" class="btn btn-login">Masuk</button>
+            </form>
+
+            <div class="login-divider">
+              <span>atau</span>
+            </div>
+
+            <div class="login-signup">
+              <p>Belum punya akun?</p>
+              <a href="#" class="btn btn-signup">Daftar Sekarang</a>
+            </div>
+          </div>
+
+          <div class="login-features">
+            <h3>Mengapa Bergabung?</h3>
+            <div class="features-list">
+              <div class="feature-item">
+                <div class="feature-icon">🎯</div>
+                <h4>Akses Eksklusif</h4>
+                <p>Panduan lengkap dan tips khusus dari para ahli pertanian.</p>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">👥</div>
+                <h4>Komunitas</h4>
+                <p>
+                  Terhubung dengan ribuan petani modern dan berbagi pengalaman.
+                </p>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">📊</div>
+                <h4>Pembaruan Rutin</h4>
+                <p>Informasi pasar terbaru dan teknik budidaya terkini.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="year"></span> PertanianPintar — Semua hak dilindungi.
+        </p>
+        <p class="small">
+          Sumber: teknik budidaya umum dan praktik terbaik pertanian.
+        </p>
+      </div>
+    </footer>
+
+    <script src="login.js"></script>
+  </body>
+</html>
